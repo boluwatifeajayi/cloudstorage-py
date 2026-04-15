@@ -1,0 +1,71 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cloudstorage-py"
+version = "1.0.0"
+description = "Unified cloud storage SDK for AWS S3, Google Cloud Storage, and Cloudflare R2. Swap providers without changing your code."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+keywords = [
+    "cloud storage",
+    "aws",
+    "s3",
+    "gcs",
+    "google cloud storage",
+    "cloudflare",
+    "r2",
+    "sdk",
+    "abstraction",
+    "storage",
+]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Topic :: Internet",
+    "Topic :: Software Development :: Libraries",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+    "Intended Audience :: Developers",
+    "Development Status :: 5 - Production/Stable",
+]
+
+[project.optional-dependencies]
+s3 = ["boto3>=1.28.0"]
+gcs = ["google-cloud-storage>=2.10.0"]
+r2 = ["boto3>=1.28.0"]
+all = [
+    "boto3>=1.28.0",
+    "google-cloud-storage>=2.10.0",
+]
+dev = [
+    "pytest>=7.4.0",
+    "pytest-cov>=4.1.0",
+    "python-dotenv>=1.0.0",
+    "mypy>=1.5.0",
+    "boto3-stubs[s3]>=1.28.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/boluwatifeajayi/cloudstorage-py"
+Repository = "https://github.com/boluwatifeajayi/cloudstorage-py"
+"Bug Tracker" = "https://github.com/boluwatifeajayi/cloudstorage-py/issues"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["cloudstorage*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-v --tb=short"
+
+[tool.mypy]
+python_version = "3.10"
+warn_return_any = true
+warn_unused_configs = true
+ignore_missing_imports = true
