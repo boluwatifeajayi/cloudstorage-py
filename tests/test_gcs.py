@@ -15,6 +15,7 @@ import pytest
 from cloudstorage.config import GCSConfig
 from cloudstorage.exceptions import ObjectNotFoundError, UploadError
 from cloudstorage.models import StorageObject, UploadResult
+from cloudstorage.providers.gcs import GCSProvider
 
 
 @pytest.fixture()
@@ -47,7 +48,7 @@ def _make_blob(
     return blob
 
 
-def _make_gcs_provider(config: GCSConfig, mock_bucket: MagicMock) -> "GCSProvider":  # type: ignore[name-defined]
+def _make_gcs_provider(config: GCSConfig, mock_bucket: MagicMock) -> GCSProvider:
     """
     Build a GCSProvider with google.cloud.storage entirely mocked out.
     We patch both the Client and the service_account.Credentials so no

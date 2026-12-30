@@ -2,8 +2,7 @@
 
 **Unified Python SDK for AWS S3, Google Cloud Storage, and Cloudflare R2**
 
-[![PyPI version](https://img.shields.io/pypi/v/cloudstorage-py.svg)](https://pypi.org/project/cloudstorage-py/)
-[![Python versions](https://img.shields.io/pypi/pyversions/cloudstorage-py.svg)](https://pypi.org/project/cloudstorage-py/)
+[![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](pyproject.toml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Providers](https://img.shields.io/badge/providers-S3%20%7C%20GCS%20%7C%20R2-blue.svg)](#supported-providers)
 
@@ -33,18 +32,20 @@ result = client.upload("photo.jpg", "images/photo.jpg")   # same line, new provi
 
 ## Installation
 
+Not on PyPI yet, so install it from GitHub:
+
 ```bash
 # All providers
-pip install cloudstorage-py[all]
+pip install "cloudstorage-py[all] @ git+https://github.com/boluwatifeajayi/cloudstorage-py"
 
 # Just AWS S3
-pip install cloudstorage-py[s3]
+pip install "cloudstorage-py[s3] @ git+https://github.com/boluwatifeajayi/cloudstorage-py"
 
 # Just Google Cloud Storage
-pip install cloudstorage-py[gcs]
+pip install "cloudstorage-py[gcs] @ git+https://github.com/boluwatifeajayi/cloudstorage-py"
 
 # Just Cloudflare R2
-pip install cloudstorage-py[r2]
+pip install "cloudstorage-py[r2] @ git+https://github.com/boluwatifeajayi/cloudstorage-py"
 ```
 
 ---
