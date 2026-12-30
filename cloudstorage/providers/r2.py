@@ -71,7 +71,7 @@ class R2Provider(BaseStorageProvider):
             import boto3  # type: ignore[import-untyped]
         except ImportError as exc:
             raise AuthenticationError(
-                "boto3 is not installed. Run: pip install cloudstorage-py[r2]"
+                "boto3 is not installed. Run: pip install boto3"
             ) from exc
 
         self.config = config

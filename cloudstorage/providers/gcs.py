@@ -54,7 +54,7 @@ class GCSProvider(BaseStorageProvider):
         except ImportError as exc:
             raise AuthenticationError(
                 "google-cloud-storage is not installed. "
-                "Run: pip install cloudstorage-py[gcs]"
+                "Run: pip install google-cloud-storage google-auth"
             ) from exc
 
         if not os.path.isfile(config.credentials_path):
