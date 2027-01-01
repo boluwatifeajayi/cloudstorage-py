@@ -2,6 +2,7 @@
 
 **Unified Python SDK for AWS S3, Google Cloud Storage, and Cloudflare R2**
 
+[![Tests](https://github.com/boluwatifeajayi/cloudstorage-py/actions/workflows/tests.yml/badge.svg)](https://github.com/boluwatifeajayi/cloudstorage-py/actions/workflows/tests.yml)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](pyproject.toml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Providers](https://img.shields.io/badge/providers-S3%20%7C%20GCS%20%7C%20R2-blue.svg)](#supported-providers)
